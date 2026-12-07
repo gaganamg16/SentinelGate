@@ -264,14 +264,6 @@ The dashboard allows you to observe the running gateway demonstration.
 - Production-grade authentication and access controls
 - Evaluation using larger real-world traffic datasets
 
-## 👩‍💻 Team
-
-### SHE NOVA Hackathon Team
-
-- **Gagana M G**
-- **Kala S P**
-- **Suhasini H N**
-- **Meenaz**
 
 ---
 
