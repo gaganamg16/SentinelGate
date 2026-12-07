@@ -1,9 +1,5 @@
-\# 🛡️ SentinelGate
-
-\### An Adaptive API Gateway Against Invisible Attacks on APIs
-
-
-
+﻿# SentinelGate
+## An Adaptive API Gateway Against Invisible Attacks on APIs
 SentinelGate is a behaviour-based API security gateway designed to detect and mitigate sophisticated API attacks that traditional rate-limiting systems may overlook.
 
 
@@ -12,27 +8,24 @@ Instead of relying only on request counts, SentinelGate analyses client behaviou
 
 
 
-\---
+---
 
 
 
-\## 🚨 Problem Statement
-
-
-
+## Problem Statement
 Traditional API protection systems often struggle with:
 
 
 
-\- Distributed bot attacks
+- Distributed bot attacks
 
-\- Low-and-slow attacks
+- Low-and-slow attacks
 
-\- Credential stuffing
+- Credential stuffing
 
-\- Resource-intensive API requests
+- Resource-intensive API requests
 
-\- Coordinated malicious clients operating across multiple IP addresses
+- Coordinated malicious clients operating across multiple IP addresses
 
 
 
@@ -40,7 +33,7 @@ These attacks can appear like normal user activity and bypass basic rate-limitin
 
 
 
-\## 💡 Our Solution
+## 💡 Our Solution
 
 
 
@@ -48,31 +41,31 @@ SentinelGate introduces an adaptive reverse-proxy gateway that evaluates incomin
 
 
 
-\### Key Features
+### Key Features
 
 
 
-\- \*\*Cost-Aware Budgets:\*\* Assign different resource costs to API endpoints.
+- \*\*Cost-Aware Budgets:\*\* Assign different resource costs to API endpoints.
 
-\- \*\*Client Fingerprinting:\*\* Identify inconsistencies in client request headers.
+- \*\*Client Fingerprinting:\*\* Identify inconsistencies in client request headers.
 
-\- \*\*Behavioural Machine Learning:\*\* Use Isolation Forest to detect unusual traffic patterns.
+- \*\*Behavioural Machine Learning:\*\* Use Isolation Forest to detect unusual traffic patterns.
 
-\- \*\*Campaign Detection:\*\* Apply DBSCAN clustering to identify coordinated suspicious clients.
+- \*\*Campaign Detection:\*\* Apply DBSCAN clustering to identify coordinated suspicious clients.
 
-\- \*\*Progressive Mitigation:\*\* Allow, throttle, challenge or block requests based on risk.
+- \*\*Progressive Mitigation:\*\* Allow, throttle, challenge or block requests based on risk.
 
-\- \*\*Proof of Work:\*\* Use SHA-256-based challenges.
+- \*\*Proof of Work:\*\* Use SHA-256-based challenges.
 
-\- \*\*Live Dashboard:\*\* Monitor traffic, security events and incidents.
+- \*\*Live Dashboard:\*\* Monitor traffic, security events and incidents.
 
-\- \*\*Attack Simulation:\*\* Simulate legitimate and suspicious traffic patterns.
+- \*\*Attack Simulation:\*\* Simulate legitimate and suspicious traffic patterns.
 
-\- \*\*Benchmarking:\*\* Compare SentinelGate against a traditional rate limiter.
+- \*\*Benchmarking:\*\* Compare SentinelGate against a traditional rate limiter.
 
 
 
-\## 🏗️ System Architecture
+## 🏗️ System Architecture
 
 
 
@@ -128,7 +121,7 @@ SentinelGate introduces an adaptive reverse-proxy gateway that evaluates incomin
 
 
 
-\### Request Processing Workflow
+### Request Processing Workflow
 
 
 
@@ -148,7 +141,7 @@ SentinelGate introduces an adaptive reverse-proxy gateway that evaluates incomin
 
 
 
-\## 🧠 Machine Learning
+## 🧠 Machine Learning
 
 
 
@@ -170,33 +163,33 @@ These techniques help identify unusual behaviour that simple request-count thres
 
 
 
-\## 🛠️ Technology Stack
+## 🛠️ Technology Stack
 
 
 
-\- Python
+- Python
 
-\- NumPy
+- NumPy
 
-\- Scikit-learn
+- Scikit-learn
 
-\- Asyncio
+- Asyncio
 
-\- HTML
+- HTML
 
-\- CSS
+- CSS
 
-\- JavaScript
+- JavaScript
 
-\- HTTP
+- HTTP
 
-\- Server-Sent Events (SSE)
+- Server-Sent Events (SSE)
 
-\- SHA-256
+- SHA-256
 
 
 
-\## 📂 Project Structure
+## 📂 Project Structure
 
 
 
@@ -274,11 +267,11 @@ SentinelGate/
 
 
 
-\## ⚙️ Installation and Setup
+## ⚙️ Installation and Setup
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 
 
@@ -290,7 +283,7 @@ git clone https://github.com/gaganamg16/SentinelGate.git
 
 
 
-\### 2. Navigate into the project
+### 2. Navigate into the project
 
 
 
@@ -302,7 +295,7 @@ cd SentinelGate/sentinelgate
 
 
 
-\### 3. Create a virtual environment
+### 3. Create a virtual environment
 
 
 
@@ -314,7 +307,7 @@ python -m venv venv
 
 
 
-\### 4. Activate the environment
+### 4. Activate the environment
 
 
 
@@ -330,7 +323,7 @@ Windows PowerShell:
 
 
 
-\### 5. Install dependencies
+### 5. Install dependencies
 
 
 
@@ -342,7 +335,7 @@ pip install -r requirements.txt
 
 
 
-\### 6. Run SentinelGate
+### 6. Run SentinelGate
 
 
 
@@ -362,7 +355,7 @@ http://localhost:8080/
 
 
 
-\## 🧪 Testing
+## 🧪 Testing
 
 
 
@@ -378,7 +371,7 @@ python -m unittest discover -s tests -v
 
 
 
-\## 📊 Prototype Evaluation
+## 📊 Prototype Evaluation
 
 
 
@@ -402,23 +395,23 @@ These are simulated prototype results, not production performance guarantees.
 
 
 
-\## 🔮 Future Enhancements
+## 🔮 Future Enhancements
 
 
 
-\- Redis-backed shared state
+- Redis-backed shared state
 
-\- Multi-node gateway scaling
+- Multi-node gateway scaling
 
-\- Stronger TLS-level fingerprinting
+- Stronger TLS-level fingerprinting
 
-\- Production-grade authentication and access controls
+- Production-grade authentication and access controls
 
-\- Evaluation using larger real-world traffic datasets
+- Evaluation using larger real-world traffic datasets
 
 
 
-\## 👩‍💻 Team
+## 👩‍💻 Team
 
 
 
@@ -426,17 +419,17 @@ Developed as part of the SHE NOVA Hackathon.
 
 
 
-\- Gagana M G
+- Gagana M G
 
-\- Kala S P
+- Kala S P
 
-\- Suhasini H N
+- Suhasini H N
 
-\- Meenaz
+- Meenaz
 
 
 
-\## 🎯 Project Vision
+## 🎯 Project Vision
 
 
 
@@ -445,4 +438,5 @@ Our goal is to make API security smarter by identifying suspicious behaviour rat
 
 
 \*\*SentinelGate – Detect Behaviour. Protect APIs. Stop Invisible Attacks.\*\*
+
 
