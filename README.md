@@ -9,7 +9,7 @@
 ![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-scikit--learn-orange)
 ![API Security](https://img.shields.io/badge/Domain-API%20Security-red)
-![Project](https://img.shields.io/badge/Project-SHE%20NOVA-purple)
+
 
 **Detect • Analyse • Protect • Adapt**
 
